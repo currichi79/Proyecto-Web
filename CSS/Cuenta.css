@@ -1,0 +1,69 @@
+body{
+    background-image: url(../Images/GxoUQHbrinQCjkNmBqwgr7Ij.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+}
+h1{
+    color: white !important;
+    font-size: 80px !important;
+    font-family: "Open Sans", sans-serif;
+    margin-left: 8em;
+}
+.f{
+    display: flex;
+}
+.c{
+    margin-left: 24em;
+    background-color: #6385a6;
+    border-radius: 27px;
+    font-size: 30px;
+    height: 500px;
+    width: 500px;
+    padding-top: 30px;
+}
+label{
+    display: inline !important;
+    width: 30% !important;
+    padding: 50px;
+}
+input{
+    display: inline !important;
+    width: 50% !important;
+}
+button{
+    justify-content: center !important;
+}
+div.card{
+    height: 200px !important;
+}
+.form-group{
+    margin-top: 20px;
+}
+.psw{
+    width: 45% !important;
+}
+.pwl{
+    padding-right: 30px !important;
+}
+.user{
+    padding-bottom: 20px;
+}
+.passw{
+    padding-bottom: 20px;
+}
+.adm{
+    display: inline !important;
+    width: 40% !important;
+}
+.adl{
+    display: inline !important;
+    padding-right: 15px !important;
+}
+.cc{
+    margin-left: 8em;
+    margin-top: 1em;
+    width: 200px;
+    height: 50px;
+    font-size: 20px !important;
+    border-radius: 10px !important;
+}

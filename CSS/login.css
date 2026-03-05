@@ -1,0 +1,68 @@
+body{
+    background-image: url(../Images/GxoUQHbrinQCjkNmBqwgr7Ij.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+}
+h1{
+    color: white !important;
+    font-size: 80px !important;
+    font-family: "Open Sans", sans-serif;
+    margin-left: 8em;
+}
+.f{
+    display: flex;
+}
+.c{
+    margin-left: 24em;
+    background-color: #6385a6;
+    border-radius: 27px;
+    font-size: 30px;
+    height: 100%;
+    width: 500px;
+    padding-top: 30px;
+}
+label{
+    display: inline !important;
+    width: 30% !important;
+    padding: 50px;
+}
+input{
+    display: inline !important;
+    width: 50% !important;
+}
+button{
+    justify-content: center !important;
+}
+div.card{
+    height: 200px !important;
+}
+.form-group{
+    margin-top: 20px;
+}
+.psw{
+    width: 45% !important;
+}
+.pwl{
+    padding-right: 30px !important;
+}
+.user{
+    padding-bottom: 50px;
+}
+.passw{
+    padding-bottom: 50px;
+}
+.lnk{
+    margin-left: 25px;
+}
+.lgn{
+    margin-left: 8em;
+    margin-top: 5em;
+    margin-bottom: 5px;
+    width: 200px;
+    height: 50px;
+    font-size: 20px !important;
+    border-radius: 10px !important;
+}
+.g-recaptcha{
+    margin-left: 100px !important;
+}
